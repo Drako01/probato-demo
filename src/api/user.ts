@@ -1,3 +1,3 @@
-export function getUserName(id: string): string {
+export function getDisplayName(id: string): string {
   return `user-${id}`;
 }
